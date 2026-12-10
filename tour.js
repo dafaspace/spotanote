@@ -91,6 +91,8 @@ const Tour = (() => {
   function auto() {
     let seen = true;
     try { seen = store.get('spotanote-tour') === '1' || localStorage.getItem('spotanote-v1') !== null; } catch { seen = true; }
+    // Someone who came to read the privacy notice gets it first; the intro waits for their next visit.
+    if (location.hash === '#privacy') return;
     if (!seen) setTimeout(() => typeof Rewards !== 'undefined' ? Rewards.heroes(start) : start(), 500);
   }
   return { start, press, auto, reset: () => { wrongRun = 0; } };

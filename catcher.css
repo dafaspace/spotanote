@@ -1,4 +1,4 @@
-@import url('fonts/fonts.css?v=6b72c53b5e');
+@import url('fonts/fonts.css?v=6dbe9f36b3');
 :root{
   /* Spotanote's palette: the single source for every colour in the HTML interface (the canvas art keeps its own in catcher.js). Contrast on --bg measured by _Tastebook, 3 Nov 2026: text 14.5:1, muted 6.2:1, lime 14.1:1, orange 9.7:1. */
   --bg:#101c1b;--panel:#182725;--panel-2:#1c2b26;--well:#15221f;--raised:#2a3b30;--track:#2c4031;
@@ -288,3 +288,6 @@ body[data-layout="2"] .hud .well-cell small{margin:0}
 .polaroid canvas{width:112px;height:112px;image-rendering:pixelated;background:#182725}.polaroid figcaption{display:flex;flex-direction:column;align-items:center;gap:4px}
 .polaroid b{font:16px var(--display);letter-spacing:.1em;margin-top:4px}.polaroid .role{font-size:12px;color:#527c43}.polaroid.bo .role{color:#503080}.polaroid p{margin:4px 0 0;font-size:12px;line-height:1.5;color:#38412f}
 @media(max-width:520px){.heroes{flex-wrap:nowrap}.polaroid{width:auto;flex:1;padding:8px 8px 12px}.polaroid canvas{width:80px;height:80px}}
+
+/* Privacy sheet (10 Dec 2026): the same wording as Mind the Cat!, hosting named as it is here. */
+.priv-list{margin:14px 0 4px;padding-inline-start:18px;line-height:1.7}.priv-list li{margin-bottom:10px}.priv-list a{color:var(--text)}
