@@ -1,4 +1,4 @@
-@import url('fonts/fonts.css?v=6dbe9f36b3');
+@import url('fonts/fonts.css?v=3c1d843fee');
 :root{
   /* Spotanote's palette: the single source for every colour in the HTML interface (the canvas art keeps its own in catcher.js). Contrast on --bg measured by _Tastebook, 3 Nov 2026: text 14.5:1, muted 6.2:1, lime 14.1:1, orange 9.7:1. */
   --bg:#101c1b;--panel:#182725;--panel-2:#1c2b26;--well:#15221f;--raised:#2a3b30;--track:#2c4031;
@@ -291,3 +291,5 @@ body[data-layout="2"] .hud .well-cell small{margin:0}
 
 /* Privacy sheet (10 Dec 2026): the same wording as Mind the Cat!, hosting named as it is here. */
 .priv-list{margin:14px 0 4px;padding-inline-start:18px;line-height:1.7}.priv-list li{margin-bottom:10px}.priv-list a{color:var(--text)}
+/* From the same author (10 Dec 2026, waiting for Dafa): one quiet card in Options and at the end of Statistics, never in the game. */
+.more{display:flex;align-items:center;gap:12px;margin:18px 0 0;padding:10px 12px;border:1px solid var(--line);color:var(--text);text-decoration:none;min-height:44px}.more img{flex:none;image-rendering:auto}.more-h{display:block;color:var(--muted);font-size:12px;margin-bottom:4px}.more .tag{font-style:normal;color:var(--muted);font-size:12px}.more-line{display:block;color:var(--muted);font-size:12px;line-height:1.6;margin-top:4px}
