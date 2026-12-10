@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 // Pressed state on every tap, taken whole from Cinemail (app/index.html, initPressFeedback; root CLAUDE.md, "Taps").
 // The tap highlight is off on html, so this is the only thing that answers a touch. Delegated, because iOS WKWebView fires :active unreliably

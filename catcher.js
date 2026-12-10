@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],canvas=$('#field'),ctx=canvas.getContext('2d');
 // Pixel icons on a 16 grid, one map for the whole interface (Tastebook, 3 Nov 2026). Paint with data-ic="name";

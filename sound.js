@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 // The game's voice: the NES-style chip (chip-core.js in an AudioWorklet) plus an optional warm finish.
 // Warm: a low shelf brings back the body the console's 440 Hz filter takes away, a "TV speaker" low-pass softens the top, a gentle tape-like saturation and a short room glue it.
@@ -9,7 +10,7 @@ const Sound = {
   start(ctx) {
     if (this.ctx || !ctx || !ctx.audioWorklet) return;
     this.ctx = ctx;
-    ctx.audioWorklet.addModule('chip-worklet.js?v=6e7c5055d7').then(() => {
+    ctx.audioWorklet.addModule('chip-worklet.js?v=4040f7036b').then(() => {
       this.node = new AudioWorkletNode(ctx, 'chip', { numberOfInputs: 0, outputChannelCount: [1] });
       // the drums play on a second chip of their own (Dafa, 25 Nov 2026: a drum volume in Options): the triangle has no volume on the chip,
       // so only a separate output can be turned down; it also keeps drum hits from cutting the notes' triangle and noise

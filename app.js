@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let mode='notes',level=0,running=false,locked=false,question=null,deadline=0,started=0,score=0,streak=0,attempts=0,tick,nextTimer;
 // Answers are language-neutral keys (n:step:acc, i:id, c:step:acc:type) and become words only on screen, so statistics survive a language switch.

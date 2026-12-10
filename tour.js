@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 /* First-visit tips and one hint for a player who is stuck (Dafa, 26 Nov 2026: a short tour of 3 steps, plus a hint after two wrong presses in a row).
    The tour points at the real controls: the staff and piano, the mode button, the Options button. It shows once, to a player with no stats yet,

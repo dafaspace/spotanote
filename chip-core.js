@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 // Spotanote's sound chip, modelled on the NES APU (2A03) as documented on the NESdev Wiki (APU, APU Pulse, APU Triangle, APU Noise, APU Envelope, APU Mixer):
 // two pulse voices with the chip's four duty cycles, a 32-step triangle, a 15-bit LFSR noise voice, envelopes clocked at the chip's 240 Hz quarter-frame,
 // the non-linear mixer and the console's output filters. Pitches are snapped to the periods the real chip can play.

@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 // Texts of the classic trainer, merged into STRINGS from i18n.js. Interval and chord names are music terms: a wrong term reads as a wrong answer, so every language except en and ru waits for a native musician (docs/LANGUAGES.md).
 const TRAINER_STRINGS={

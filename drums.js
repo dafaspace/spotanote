@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 /* The drum part under random notes, written the way NES composers wrote drums (Dafa, 25 Nov 2026: the first loop was thin, the same every bar, strong beats only;
    then: five styles, each growing the same way, with different rhythms).

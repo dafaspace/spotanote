@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 /* The classic trainer in the game's 8-bit look (Dafa, 10 Nov 2026): catcher.css gives the palette, fonts, buttons and header; this file only lays out the trainer. The staff sits on a cream sheet, dark ink on paper, so notation reads the way it does in a book. */
 .trainer{--paper:#efe6c8;--paper-edge:#c9bd98;--ink:#26211a;--staff:#8c8268}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

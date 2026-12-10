@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 /* Rewards v1 (Dafa, 27-28 Nov 2026; docs/REWARDS-2026-11.md and CLAUDE.md, "Решения владельца" of 27 and 28 Nov).
    A cell is clef x level x note set (3, 5, 8, 11): 24 cells, plus melodies (piece x clef). "Weak" earns nothing, its notes keep changing.

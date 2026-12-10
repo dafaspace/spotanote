@@ -1,0 +1,14 @@
+// spotanote.com: a Cloudflare Worker that serves only the built game as static files, no script
+// (moving from GitHub Pages on 10 Dec 2026, Dafa's answer 276; same shape as dafaspace.com).
+// This file lives in the private source repo (site-worker/) and is copied into the site repo
+// dafaspace/spotanote by scripts/publish.sh, where Cloudflare Workers Builds deploys it on push to main.
+{
+  "name": "spotanote",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}

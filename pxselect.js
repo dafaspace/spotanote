@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 // Pixel menus in place of the browser's drop-downs (Dafa, 11 Nov 2026: "очень важно").
 // The native <select> stays in the page as the source of truth, hidden: the game still sets .value, fills options and listens to change,

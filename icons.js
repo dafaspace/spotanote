@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 // Pixel icons on a 16-grid, shared by the game and the trainer (Cinemail's pattern: one map, painted through data-ic).
 // a row string is drawn cell by cell, '#' filled. Convert whole blocks at once: a half-converted block looks worse than none.

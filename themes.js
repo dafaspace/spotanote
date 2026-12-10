@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 // Spotanote's three 8-bit themes (Dafa, 11 Nov 2026), from Tastebook's round of worlds (_Tastebook/rounds/spotanote-8bit, WORLDS gbc, nes, onebit; tokens.json apps.notecatcher.themes).
 // A theme changes only the colour table, the display font and the frames: layout, sound and shapes stay the same.

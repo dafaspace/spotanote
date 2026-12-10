@@ -1,5 +1,6 @@
+/* © Daniel Fainberg. All rights reserved. */
 // AudioWorklet host for the chip: the main thread posts note events with AudioContext times, the chip renders them sample-exact.
-import { Chip } from './chip-core.js?v=e2a4c38c3e';
+import { Chip } from './chip-core.js?v=eef17bc06c';
 class ChipProcessor extends AudioWorkletProcessor {
   constructor() {
     super();

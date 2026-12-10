@@ -1,3 +1,4 @@
+/* © Daniel Fainberg. All rights reserved. */
 'use strict';
 // Melody mode with accompaniment (Dafa, 10 Nov 2026): the caught notes are the piece's melody, the chip plays the piece's own accompaniment under them,
 // and the music waits for the player. One clock drives both the sound and the flight of the notes, so they cannot drift apart.
